@@ -1,0 +1,5 @@
+ffmpeg -loop 1 -i a.jpg -i au.mp3 -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" -c:v libx264 -tune stillimage -c:a aac -b:a 192k -pix_fmt yuv420p -shor
+test salida.mp4
+
+ffmpeg -loop 1 -i ____.jpg -i au.mp3 -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" -c:v libx264 -tune stillimage -c:a aac -b:a 192k -pix_fmt yuv420p -shortest _____.mp4
+
